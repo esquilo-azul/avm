@@ -50,6 +50,11 @@ module Avm
         def subject
           nil
         end
+
+        # @return [String]
+        def to_s
+          "Null [#{scm.path}]"
+        end
       end
     end
   end
