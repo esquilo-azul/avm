@@ -3,4 +3,6 @@ en:
     sources:
       base:
         sub:
+          add_commit_message: 'Sub[%{sub_path}]: add.'
+          add_version_commit_message: "Sub[%{sub_path}]: add '%{version}'."
           remove_commit_message: 'Sub[%{sub_path}]: remove.'

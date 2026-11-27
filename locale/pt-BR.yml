@@ -3,4 +3,6 @@ pt-BR:
     sources:
       base:
         sub:
+          add_commit_message: 'Sub[%{sub_path}]: adiciona.'
+          add_version_commit_message: "Sub[%{sub_path}]: adiciona '%{version}'."
           remove_commit_message: 'Sub[%{sub_path}]: remove.'
