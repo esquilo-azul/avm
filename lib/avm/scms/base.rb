@@ -39,6 +39,14 @@ module Avm
         end
       end
 
+      # @param sub_path [Pathname]
+      # @param application [Avm::Applications::Base]
+      # @param branch [String, nil]
+      # @return [void]
+      def sub_add(sub_path, application, branch = nil) # rubocop:disable Lint/UnusedMethodArgument
+        raise_abstract_method __method__
+      end
+
       # @return [Enumerable<Avm::Scms::Base>]
       def subs
         raise_abstract_method __method__
