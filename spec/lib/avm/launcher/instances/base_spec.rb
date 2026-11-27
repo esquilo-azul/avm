@@ -2,6 +2,7 @@
 
 RSpec.describe Avm::Launcher::Instances::Base do
   include_context 'with_launcher'
+
   let(:fixtures_dir) { __dir__.to_pathname.join('base_spec_files') }
 
   before do
