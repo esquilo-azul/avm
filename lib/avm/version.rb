@@ -1,5 +1,5 @@
 # frozen_string_literal: true
 
 module Avm
-  VERSION = '0.105.1'
+  VERSION = '0.106.0'
 end
